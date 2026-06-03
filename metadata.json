@@ -1,0 +1,6 @@
+{
+  "name": "Mehrab Mandi",
+  "description": "Authentic Yemeni Mandi Restaurant in Kochi and Kozhikode, Kerala, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
